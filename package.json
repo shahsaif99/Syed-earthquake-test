@@ -1,0 +1,44 @@
+{
+  "name": "earthquake-dashboard",
+  "version": "1.0.0",
+  "description": "Earthquake Data Dashboard with Vue 3, Quasar, TypeScript, ECharts, and OpenLayers",
+  "productName": "Earthquake Dashboard",
+  "author": "Developer",
+  "private": true,
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "lint": "eslint --ext .js,.ts,.vue ./",
+    "format": "prettier --write \"**/*.{js,ts,vue,scss,html,md,json}\" --ignore-path .gitignore",
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.16.4",
+    "axios": "^1.6.0",
+    "date-fns": "^2.30.0",
+    "echarts": "^5.4.3",
+    "ol": "^8.2.0",
+    "pinia": "^2.1.7",
+    "quasar": "^2.12.0",
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.4",
+    "vue-echarts": "^6.6.9"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^1.7.0",
+    "@types/node": "^20.5.9",
+    "@typescript-eslint/eslint-plugin": "^6.7.0",
+    "@typescript-eslint/parser": "^6.7.0",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.49.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-vue": "^9.17.0",
+    "prettier": "^3.0.3",
+    "typescript": "~5.2.2"
+  },
+  "engines": {
+    "node": "^18 || ^16 || ^14.19",
+    "npm": ">= 6.13.4",
+    "yarn": ">= 1.21.1"
+  }
+}
